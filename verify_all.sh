@@ -31,7 +31,7 @@ echo "=== [7/9] Signed Ramsey r_pm(5, 8) >= 29 (Sp(6,2) / comp(T(8)), all 28 roo
 python3 "$ROOT/07_signed_ramsey_twographs/verify_r58_sp6_t8.py"
 
 echo ""
-echo "=== [8/9] Erdos #301 / OEIS A390394 (g(72..77) exact Fraction verification) ==="
+echo "=== [8/9] Erdos #301 / OEIS A390394 (feasible lower-bound witnesses, exact Fraction check) ==="
 python3 "$ROOT/08_erdos_301_a390394/verify_301.py" "$ROOT/08_erdos_301_a390394/witness_301_N77.json"
 
 echo ""
