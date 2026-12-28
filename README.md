@@ -1,5 +1,7 @@
 # Witness Research — Verified Combinatorial & Coding Exhibits
 
+[![Verify All Witnesses](https://github.com/witnessresearch/witnesses/actions/workflows/verify.yml/badge.svg)](https://github.com/witnessresearch/witnesses/actions/workflows/verify.yml)
+
 Zero-dependency witness files and independent verifiers for six mathematical and combinatorial construction suites by **Witness Research** (founded by Aarav Shah).
 
 Every exhibit in this repository can be verified locally from scratch using Python 3 standard library (and optionally `g++` / Magma for the exhaustive $\mathbb{F}_8$ linear code weight check):

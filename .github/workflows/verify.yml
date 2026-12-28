@@ -1,0 +1,21 @@
+name: Verify All Witnesses
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Run all 6 Python zero-dependency witness verifiers
+        run: bash verify_all.sh
+
+      - name: Run exhaustive GF(8) [92, 9, 66]_8 C++ codeword verifier (8^9 - 1 codewords)
+        run: |
+          g++ -O3 -std=c++17 01_codetables_F8_92_9_66/verify_f8_zero_trust.cpp -o /tmp/verify_f8
+          /tmp/verify_f8
