@@ -1,8 +1,8 @@
-# Witness Research — Verified Combinatorial & Coding Exhibits
+# Qedent Research — Verified Combinatorial & Coding Exhibits
 
 [![Verify All Witnesses](https://github.com/witnessresearch/witnesses/actions/workflows/verify.yml/badge.svg)](https://github.com/witnessresearch/witnesses/actions/workflows/verify.yml)
 
-Zero-dependency witness files and independent verifiers for nine mathematical and combinatorial construction suites by **Witness Research** ([witnessresearch.vercel.app](https://witnessresearch.vercel.app), founded by Aarav Shah).
+Zero-dependency witness files and independent verifiers for nine mathematical and combinatorial construction suites by **Qedent Research** ([witnessresearch.vercel.app](https://witnessresearch.vercel.app), founded by Aarav Shah).
 
 Every exhibit in this repository can be verified locally from scratch using Python 3 standard library (and optionally `g++` / Magma for the exhaustive $\mathbb{F}_8$ linear code weight check):
 
@@ -30,7 +30,7 @@ bash verify_all.sh
 - `02_packomania_12_records/packomania_submission_2026.zip` is preserved verbatim as exported; `verify_packomania_zip.py` performs an independent stdlib 60-digit `Decimal` verification of all 12 coordinate files and `SHA256SUMS.txt` without executing any script inside the archive.
 
 ## Contact
-**Witness Research** — Founded by Aarav Shah  
+**Qedent Research** — Founded by Aarav Shah  
 Website: `https://witnessresearch.vercel.app`  
 Email: `witnessresearchlive@gmail.com`  
 GitHub: `https://github.com/witnessresearch`
